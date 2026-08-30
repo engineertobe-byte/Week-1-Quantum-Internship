@@ -1,0 +1,32 @@
+======================================================================
+DAY 2 — GATE PLAYGROUND MODULE
+QAI Labs Week 1 Quantum Portfolio
+======================================================================
+
+--- X Gate (Bit Flip) ---
+X on |0>: 1.0000|1>
+X on |1>: 1.0000|0>
+
+--- Z Gate (Phase Flip) ---
+Z on |0>: 1.0000|0>
+Z on |1>: -1.0000|1>
+
+--- H Gate (Hadamard/Superposition) ---
+H on |0>: 0.7071|0> + 0.7071|1>
+H on |1>: 0.7071|0> + -0.7071|1>
+
+--- CNOT Gate (Controlled-X) ---
+CNOT on |00>: 1.0000|00>
+CNOT on |01>: 1.0000|10>
+CNOT on |10>: 1.0000|11>
+CNOT on |11>: 1.0000|01>
+
+--- Toffoli Gate (CCX) ---
+Toffoli on |000>: 1.0000|000>
+Toffoli on |001>: 1.0000|100>
+Toffoli on |010>: 1.0000|010>
+Toffoli on |011>: 1.0000|110>
+Toffoli on |100>: 1.0000|001>
+Toffoli on |101>: 1.0000|101>
+Toffoli on |110>: 1.0000|111>
+Toffoli on |111>: 1.0000|011>
