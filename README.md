@@ -2,8 +2,7 @@
 
 ## Author
 
-**Boutaina El Hourri — Qiskit Advocate**  
-GitHub: `starswithboutaina`  
+**Boutaina El Hourri — Qiskit Advocate**    
 Date: 30 August 2026
 
 > One project, one module a day, for seven days — a single coherent, interview-ready portfolio that grows daily and proves entanglement, phase kickback, amplitude amplification, and why over-rotation matters.
@@ -315,7 +314,6 @@ nbformat
 
 ## Author Links
 
-- GitHub: `starswithboutaina`
 - Project: QAI Labs Week 1 — The Quantum Portfolio Project
 - Contact: Boutaina El Hourri — Qiskit Advocate
 
